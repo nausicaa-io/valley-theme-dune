@@ -1,6 +1,6 @@
 # Dune
 
-Dune is a Valley theme: a desert at dusk. Dark is night-desert umber with spice orange; Light is the same spice on sand paper. The design specification lives in the development realm at `research/dune/theme-spec.md`, with `research/dune/showcase.md` as the synthetic test note.
+Dune is a Valley theme: a desert at dusk, made by hand. Its craft is analog (ink, engraving, ruled paper), never digital. Dark is night-desert umber with spice orange; Light is the same spice on sand paper. The design specification lives in the development realm at `research/dune/theme-spec.md`, with `research/dune/showcase.md` as the synthetic test note.
 
 ## Decisions
 
@@ -12,10 +12,11 @@ Dune is a Valley theme: a desert at dusk. Dark is night-desert umber with spice 
 - Every corner is square, radius 0 (18 Dec): all radius tokens 0, one `border-radius: 0 !important` rule, and the active tab's corner-curve pseudo-elements hidden.
 - No accent edge bars: active states are fills, pane rules are 1px structural hairlines (`#3d3024` Dark, `#cbb68f` Light).
 - The horizontal rule is a sun on the horizon: a spice line fading in from both ends, broken in the middle by a small spice disc.
-- Quotes are italic on a faint spice tint, callouts tinted, neither with a left border.
+- Analog print details (18 Dec): quotes are italic with a narrow engraved strip of spice hatching at the left and no tint; tables are ruled like a ledger (ink rule above and below, a double rule under the uppercase header, no vertical rules); tags are stamped (transparent with a spice outline). Callouts stay tinted.
+- The fonts stay Michroma, Jost and IBM Plex Mono (18 Dec): analog serif faces (carved capitals, calligraphic book serif) were tried and rejected. The analog feel comes from the icons and the print details, not the type.
 - Selection is spice at 30% (Dark) / 36% (Light); the `==highlight==` colour is deep rust in Dark and pale wheat in Light, distinct from selection.
 - Tooltips: a near-black chip with a spice keycap in both modes (`--tooltip-*` set in both appearance blocks).
-- The theme ships its own icon for every system icon id, registered in `config.json`; `-active` variants only for bookmarks, home, data-hub and panels-menu. Icon language: 24px grid, 1.5 stroke, square caps, miter joins, square containers, one tinted band of settled sand under a single dune curve in each main body (0.25, 0.45 when active), circles kept as sun discs, a horizon (dune curve and sun) for places and appearance. Plugin rail icons belong to their plugins and are not themed.
+- The theme ships its own icon for every system icon id, registered in `config.json`; `-active` variants only for bookmarks, home, data-hub and panels-menu. Icon language (18 Dec, hand-inked): 24px grid, 1.6 stroke, round caps and joins like a pen nib, straight strokes drawn with a slight hand-made bow, square containers, one band of settled sand under a single dune curve in each main body rendered as engraved 45° hatching (cross-hatched when active), circles kept as sun discs, a horizon (dune curve and sun) for places and appearance. Plugin rail icons belong to their plugins and are not themed. The icons are generated: square-cut sources and the ink converter live outside this repository; never hand-edit the inked files, redraw the source and reconvert. Icons with digits or detail must stay legible at 16px (no circle around `15`, no detail inside the reset-zoom lens).
 - Every Light and Dark text pair stays at least 4.5:1 and every control border at least 3:1; recheck both modes after any colour change (`contrast.py` in the lane).
 - Everything bundled is redistributable: theme code and artwork are MIT; fonts are OFL.
 - Public files name no film, book, studio, character, other application, theme or author: describe the look, never its origin.

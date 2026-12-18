@@ -23,8 +23,9 @@
   --dune-display: 'Michroma', 'Jost', system-ui, sans-serif;
   --files-font: var(--interface-font);
   --footer-font: var(--interface-font);
-  --search-title-font: var(--interface-font);
-  --bookmarks-title-font: var(--interface-font);
+  --files-title-font: var(--dune-display);
+  --search-title-font: var(--dune-display);
+  --bookmarks-title-font: var(--dune-display);
   --radius-sm: 0;
   --radius: 0;
   --radius-lg: 0;
@@ -170,11 +171,11 @@
   --markdown-code-border: var(--border-medium);
   --markdown-code-padding: 14px;
   --markdown-code-radius: var(--radius);
-  --markdown-quote-bg: var(--accent-soft-bg);
+  --markdown-quote-bg: transparent;
   --markdown-quote-text: var(--text-color);
   --markdown-quote-border: transparent;
   --markdown-quote-border-width: 0;
-  --markdown-quote-padding: 12px;
+  --markdown-quote-padding: 4px 0 4px 22px;
   --markdown-quote-radius: var(--radius);
   --markdown-callout-bg: var(--accent-soft-bg);
   --markdown-callout-text: var(--text-color);
@@ -192,15 +193,15 @@
   --markdown-callout-danger: var(--negative-color);
   --markdown-callout-bug: var(--negative-color);
   --markdown-callout-example: var(--syntax-number);
-  --markdown-tag-bg: var(--accent-tint-bg);
+  --markdown-tag-bg: transparent;
   --markdown-tag-text: var(--accent-tint-text);
-  --markdown-tag-border: transparent;
+  --markdown-tag-border: color-mix(in srgb, var(--accent-tint-text) 70%, transparent);
   --markdown-tag-radius: 0;
   --markdown-table-bg: transparent;
-  --markdown-table-header-bg: var(--container-color-light);
+  --markdown-table-header-bg: transparent;
   --markdown-table-header-text: var(--title-color);
   --markdown-table-border: var(--border-medium);
-  --markdown-table-stripe: var(--accent-soft-bg);
+  --markdown-table-stripe: transparent;
   --markdown-table-text: var(--text-color);
   --markdown-table-padding: 10px;
   --markdown-embed-bg: var(--accent-soft-bg);
@@ -311,6 +312,7 @@
   --dune-spice: #ec8f4a;
   --dune-spice-text: #1b1611;
   --dune-divider: #ec8f4a;
+  --dune-ink-rule: #8c7a62;
   --switch-thumb-shadow: 0 1px 2px rgb(0 0 0 / 40%);
 }
 
@@ -401,6 +403,7 @@
   --dune-spice: #ec8f4a;
   --dune-spice-text: #24190f;
   --dune-divider: #b5713a;
+  --dune-ink-rule: #8f7a5e;
 }
 
 :where([data-design-theme='dune']) .btn-primary { background: var(--dune-button); color: var(--dune-button-text); font-weight: 500; letter-spacing: .02em; }
@@ -417,7 +420,15 @@
 
 :where([data-design-theme='dune']) .markdown-body h6, :where([data-design-theme='dune']) .cm-markdown .cm-line.md-heading-6 { text-transform: uppercase; letter-spacing: .12em; font-size: .82em; }
 
-:where([data-design-theme='dune']) :is(.markdown-body, .md-editor) blockquote { font-style: italic; }
+:where([data-design-theme='dune']) :is(.markdown-body, .md-editor) blockquote { font-style: italic; background: repeating-linear-gradient(135deg, var(--dune-divider) 0 1px, transparent 1px 4px) left top / 7px 100% no-repeat; }
+
+:where([data-design-theme='dune']) :is(.markdown-body, .md-box) table:not(.base-data-table) { border: 0; border-top: 1px solid var(--dune-ink-rule); border-bottom: 1px solid var(--dune-ink-rule); }
+
+:where([data-design-theme='dune']) .markdown-body table th { font-family: var(--interface-font); font-weight: 700; font-size: .82em; letter-spacing: .1em; text-transform: uppercase; color: var(--text-secondary); }
+
+:where([data-design-theme='dune']) :is(.markdown-body, .md-box) table:not(.base-data-table) tr > :is(th, td) { border-left: 0; border-right: 0; }
+
+:where([data-design-theme='dune']) :is(.markdown-body, .md-box) table:not(.base-data-table) tr > th { border-top: 0; border-bottom: 3px double var(--dune-ink-rule); }
 
 :where([data-design-theme='dune']) :is(.markdown-body, .md-editor) hr { height: 9px; border: 0; background: radial-gradient(circle at 50% 50%, var(--dune-divider) 0 2.5px, transparent 3px), linear-gradient(to right, transparent, var(--dune-divider) 25%, var(--dune-divider) calc(50% - 9px), transparent calc(50% - 9px), transparent calc(50% + 9px), var(--dune-divider) calc(50% + 9px), var(--dune-divider) 75%, transparent) center / 100% 1px no-repeat; }
 
