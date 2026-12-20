@@ -23,7 +23,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/note.png">
-  <img src="gallery/light/note.png" alt="A desert survey log in reading view with wide orange headings, a ruled table of readings and a sun-shaped divider, the file tree open on the left.">
+  <img src="gallery/light/note.png" alt="A Sahara expedition log from Merzouga in reading view with wide orange headings, a ruled table of readings and a sun-shaped divider, the trip's file tree open on the left.">
 </picture>
 
 ## Headings with presence
@@ -32,7 +32,7 @@ The note title and h1 to h3 are set in a wide monumental face, the title in trac
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/editing.png">
-  <img src="gallery/light/editing.png" alt="The same survey log in editing mode, with its Markdown marks, checklist and code block visible.">
+  <img src="gallery/light/editing.png" alt="The same expedition log in editing mode, with its Markdown marks, checklist and code block visible.">
 </picture>
 
 In the editor checkboxes are filled orange, the caret and list markers take the accent, callouts are tinted, and quotes are italic beside a narrow strip of engraved hatching. Highlights, deep rust in Dark and pale wheat in Light, stay distinct from the orange selection.
@@ -41,7 +41,7 @@ In the editor checkboxes are filled orange, the caret and list markers take the 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/calendar.png">
-  <img src="gallery/light/calendar.png" alt="A week of events in Calendar's hour grid, framed by warm sand-coloured panels with square corners.">
+  <img src="gallery/light/calendar.png" alt="A week in the Sahara in Calendar's hour grid, framed by warm sand-coloured panels with square corners.">
 </picture>
 
 Calendar and other plugin pages sit in the same umber or sand chrome, with square corners, orange buttons and switches, and panel titles in small tracked capitals.
