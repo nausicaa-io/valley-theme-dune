@@ -49,8 +49,8 @@ Calendar and other plugin pages sit in the same umber or sand chrome, with squar
 ## Night umber and sand paper
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/settings.png">
-  <img src="gallery/light/settings.png" alt="The Themes page in Settings with this theme selected and its Light and Dark modes on offer.">
+  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/modes.png">
+  <img src="gallery/light/modes.png" alt="The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.">
 </picture>
 
 Dark is night-desert umber with a warm orange accent; Light is the same orange on sand paper, with burnt sienna wherever the accent is text. Choose Dune under **Settings → Themes** with **Apply theme**; it follows Valley's Light and Dark appearance, which you switch in the status bar. The active file, rail item and Settings row are solid fills, and the icons are hand-inked with engraved hatching.

@@ -1,5 +1,7 @@
 # Dune
 
+## Warm orange and monumental headings
+
 A desert at dusk for your notes: warm orange on night umber or sand paper, wide monumental headings, hand-inked icons and square corners, in Light and Dark.
 
 ![A desert survey log in reading view with wide orange headings, a ruled table of readings and a sun-shaped divider, the file tree open on the left.](gallery/dark/note.png)
@@ -20,7 +22,7 @@ Calendar and other plugin pages sit in the same umber or sand chrome, with squar
 
 ## Night umber and sand paper
 
-![The Themes page in Settings with this theme selected and its Light and Dark modes on offer.](gallery/dark/settings.png)
+![The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.](gallery/dark/modes.png)
 
 Dark is night-desert umber with a warm orange accent; Light is the same orange on sand paper, with burnt sienna wherever the accent is text. Choose Dune under **Settings → Themes** with **Apply theme**; it follows Valley's Light and Dark appearance, which you switch in the status bar. The active file, rail item and Settings row are solid fills, and the icons are hand-inked with engraved hatching.
 
